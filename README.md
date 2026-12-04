@@ -1,4 +1,4 @@
-# InfraGuard: Microservices with Compose
+# Microservices with Compose
 
 A hands-on DevOps lab: a small quotes application split into three services and started with a single command using Podman (or Docker) Compose.
 
